@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cgdvylg16utu1"]
+
+[ext_resource type="Script" uid="uid://ye31dsca1ts6" path="res://scenes/bazooka_bullet.gd" id="1_lvh1e"]
+[ext_resource type="Texture2D" uid="uid://d2lc0ocu0hhgr" path="res://assets/bala bazooka.png" id="2_lvh1e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvh1e"]
+size = Vector2(140, 96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4pret"]
+size = Vector2(116, 72)
+
+[node name="bazooka_bullet" type="CharacterBody2D" unique_id=987319745]
+scale = Vector2(0.25, 0.25)
+script = ExtResource("1_lvh1e")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=506152460]
+texture_filter = 1
+position = Vector2(-16, 36)
+scale = Vector2(5, 4.724)
+texture = ExtResource("2_lvh1e")
+
+[node name="area_destruccion" type="Area2D" parent="." unique_id=1250177267]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="area_destruccion" unique_id=414303602]
+position = Vector2(2, -4)
+shape = SubResource("RectangleShape2D_lvh1e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=674089031]
+position = Vector2(2, -4)
+shape = SubResource("RectangleShape2D_4pret")
+
+[connection signal="body_entered" from="area_destruccion" to="." method="_on_area_destruccion_body_entered"]

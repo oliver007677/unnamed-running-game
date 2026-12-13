@@ -1,0 +1,32 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1797186833
+export_presets.cfg::TextFile::-1::1797183521::0::1::::<><><>0<>0<><>::
+gancho.gd::GDScript::2197665613171298993::1797178986::0::1::::<>CharacterBody2D<><>0<>0<><>::
+gancho.tscn::PackedScene::7847084847225625823::1797178986::0::1::::<><><>0<>0<><>::uid://bwtxrvdj4imtm::::res://assets/Ganchito.png<>uid://6kth4xp65gtt::::res://gancho.gd
+icon.svg::CompressedTexture2D::9179872723436487281::1796833045::1796833052::1::::<><><>0<>0<>1d234d405408521756a3f5e2d416a0f9<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+unnamed running game.apple-touch-icon.png::CompressedTexture2D::4435066515565150706::1797180500::1797180709::1::::<><><>0<>0<>ebc6a8396fda270fed1b077dbd7fc7b9<>res://.godot/imported/unnamed running game.apple-touch-icon.png-32f2f997990cbc0759bed23d123e611c.ctex::
+unnamed running game.icon.png::CompressedTexture2D::2688394899663206545::1797180500::1797180709::1::::<><><>0<>0<>0f8fb7a393a7518674c38ff6c9b94d93<>res://.godot/imported/unnamed running game.icon.png-ea26a10be078040794785d078578c870.ctex::
+unnamed running game.png::CompressedTexture2D::8796562650756100825::1797180500::1797180709::1::::<><><>0<>0<>889e2d62577ed490773ed713424e7804<>res://.godot/imported/unnamed running game.png-ac8647e9c88cec8c73a7a40a59cfd5cb.ctex::
+::res://assets/::1797184448
+bala bazooka.png::CompressedTexture2D::9077235802792901569::1797176669::1797176765::1::::<><><>0<>0<>e4a3687afdb78ee23a460a9bfe176ccc<>res://.godot/imported/bala bazooka.png-3d8bbd8f873d10f5f3c55f53a2e3c139.ctex::
+bazooka normal disparando.png::CompressedTexture2D::3518752844383790130::1797176717::1797176765::1::::<><><>0<>0<>7b58d835e9052f8b9bd0bdd4607abd73<>res://.godot/imported/bazooka normal disparando.png-a62365314f2ffc3526371b6f42797a94.ctex::
+bazooka vacio.png::CompressedTexture2D::129704311177074275::1797176694::1797176765::1::::<><><>0<>0<>636e6e5d65d77535929a8d3220b7535b<>res://.godot/imported/bazooka vacio.png-9ecbe8b5322c503931162cf762224696.ctex::
+boton del dash joder.png::CompressedTexture2D::496718380990051619::1797176514::1797176765::1::::<><><>0<>0<>f37dceb6687c1d900ae86797c089309f<>res://.godot/imported/boton del dash joder.png-f04f118ecf5c05e70982246d873ddbd7.ctex::
+cancion peak (1).wav::AudioStreamWAV::6802798686797848559::1797174476::1797175682::1::::<><><>0<>0<>ea64f5617e7dc69b68051e3f483d616c<>res://.godot/imported/cancion peak (1).wav-ed51fd3e44b3e309fc143044a77fa985.sample::
+cancion peak.wav::AudioStreamWAV::9105839249690244409::1797168699::1797175682::1::::<><><>0<>0<>1b147ab3e1943d857188b88f497dfae0<>res://.godot/imported/cancion peak.wav-2fb9db0e890c77dd9061b8503cfb93ea.sample::
+corriendo.png::CompressedTexture2D::4850466258427931399::1797176610::1797176765::1::::<><><>0<>0<>7df7ce58049593f76e965f3f563525f2<>res://.godot/imported/corriendo.png-1c864c527228189788c35e9e3ad52495.ctex::
+dash_player.png::CompressedTexture2D::5922283562037069147::1797176447::1797176765::1::::<><><>0<>0<>4c7bc3a95f35beb43c0edf3de4839aa1<>res://.godot/imported/dash_player.png-f937f425be98a03bd0a200e34dcf5f35.ctex::
+Ganchito.png::CompressedTexture2D::3971226378459728946::1797176636::1797176765::1::::<><><>0<>0<>323dc2b847fdf3c48541b32d17276d2a<>res://.godot/imported/Ganchito.png-b6b9586d8530393c29e1c290224c9370.ctex::
+nivel 1 (1).png::CompressedTexture2D::7268645225975688884::1797176306::1797179307::1::::<><><>0<>0<>2394722a7c03773f8a22888873ea1148<>res://.godot/imported/nivel 1 (1).png-ed0f934023c895ab7c0771c88b4ac8b6.ctex::
+paraguas.png::CompressedTexture2D::2610222952287278162::1797176547::1797176765::1::::<><><>0<>0<>d386ee32f84f2aed957e95c3f4f88275<>res://.godot/imported/paraguas.png-382224d02994d515cab03ce155f75ec1.ctex::
+saltando.png::CompressedTexture2D::7710068614860715576::1797176578::1797176765::1::::<><><>0<>0<>ca77b9b3a025b868b971a780b15558e2<>res://.godot/imported/saltando.png-cac6a2c9d8be6c4816390bbb641853e4.ctex::
+sol.png::CompressedTexture2D::5515119136200194520::1797176754::1797176765::1::::<><><>0<>0<>5ce34f4eaced06ffd98f7ae2fc8cfe19<>res://.godot/imported/sol.png-db4f7946dad6b52e97b5dec95969542f.ctex::
+::res://scenes/::1797184448
+bazooka_bullet.gd::GDScript::1694536450236449887::1797160720::0::1::::<>CharacterBody2D<><>0<>0<><>::
+bazooka_bullet.tscn::PackedScene::5201486066627623262::1797178896::0::1::::<><><>0<>0<><>::uid://ye31dsca1ts6::::res://scenes/bazooka_bullet.gd<>uid://d2lc0ocu0hhgr::::res://assets/bala bazooka.png
+map.gd::GDScript::3185824072534837625::1797180060::0::1::::<>Node2D<><>0<>0<><>::
+map.tscn::PackedScene::3847816093131688515::1797180447::0::1::::<><><>0<>0<><>::uid://blnib66d1sosn::::res://scenes/map.gd<>uid://d312fr6hgn71v::::res://icon.svg<>uid://dbs8r32bn7koa::::res://assets/nivel 1 (1).png<>uid://k01gkgw8ms40::::res://scenes/player.tscn<>uid://d2y63voou26g0::::res://assets/cancion peak.wav
+player.tscn::PackedScene::755087772353675499::1797180446::0::1::::<><><>0<>0<><>::uid://dd3lcjenn2jtb::::res://scripts/player.gd<>uid://cbduqaba4d4kx::::res://assets/corriendo.png<>uid://cqm2e6vqqfwet::::res://assets/dash_player.png<>uid://dh32x6nsjvcsu::::res://assets/saltando.png<>uid://bqerl0d0boh27::::res://assets/bazooka normal disparando.png<>uid://bdgn8xhen26k1::::res://assets/paraguas.png
+::res://scripts/::1797184448
+player.gd::GDScript::7428303097113789043::1797180446::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://unanmed-running-game/::1797185393

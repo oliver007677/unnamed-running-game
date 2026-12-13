@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dj2glufduur2f"]
+
+[ext_resource type="Texture2D" uid="uid://bwtxrvdj4imtm" path="res://assets/Ganchito.png" id="1_5wn4d"]
+[ext_resource type="Script" uid="uid://6kth4xp65gtt" path="res://gancho.gd" id="1_al8q1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_al8q1"]
+atlas = ExtResource("1_5wn4d")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v4gvu"]
+atlas = ExtResource("1_5wn4d")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1el6q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_al8q1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v4gvu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_08oi7"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1711911710]
+script = ExtResource("1_al8q1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1341517519]
+sprite_frames = SubResource("SpriteFrames_1el6q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=106768106]
+shape = SubResource("RectangleShape2D_08oi7")
+disabled = true
+
+[node name="Timer" type="Timer" parent="." unique_id=1703204384]
+wait_time = 1.5
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

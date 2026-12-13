@@ -1,0 +1,14 @@
+Sprite2D
+Label
+AudioStreamPlayer2D
+Button
+Timer
+CollisionShape2D
+AnimatedSprite2D
+CharacterBody2D
+Camera2D
+CPUParticles2D
+CanvasLayer
+Area2D
+StaticBody2D
+RigidBody2D
